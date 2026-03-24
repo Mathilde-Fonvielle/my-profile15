@@ -1,0 +1,80 @@
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+  margin: 0;
+  padding: 20px;
+}
+
+/* Title */
+h1 {
+  font-size: 40px;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+h2 {
+  color: #34495e;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+/* Text */
+p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Profile image */
+img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 20px 0;
+  border: 5px solid white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Cards */
+.card {
+  background: white;
+  padding: 30px;
+  margin: 30px auto;
+  width: 600px;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect (petite animation) */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: #3498db;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #1d6fa5;
+}
+
+/* Responsive (mobile) */
+@media (max-width: 700px) {
+  .card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}
